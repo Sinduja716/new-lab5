@@ -1,1 +1,1 @@
-# new-lab5
+# simple-maven-1st-try
